@@ -1,0 +1,13 @@
+
+{
+  "crons": [
+    {
+      "path": "/api/reminders?slot=noon",
+      "schedule": "0 4 * * *"
+    },
+    {
+      "path": "/api/reminders?slot=evening",
+      "schedule": "0 12 * * *"
+    }
+  ]
+}
